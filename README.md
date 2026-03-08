@@ -11,7 +11,7 @@
 
 ---
 
-- 🔭 I’m currently working on [Message Sandbox for Android](https://github.com/tejamarikiri)  
+- 🔭 I’m currently working on [Message Sandbox for Android](https://github.com/Lavanya-Malleboyina)  
 - 🌱 I’m currently learning **AI & Full Stack Development**  
 - 👯 I’m looking to collaborate on [Predictive-Test-Generator](https://github.com/Lavanya-Malleboyina/Predictive-Test-Generator)  
 - 🤝 I’m looking for help with [Predictive-Test-Generator](https://github.com/Lavanya-Malleboyina/Predictive-Test-Generator)  
